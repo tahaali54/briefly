@@ -1,0 +1,30 @@
+{
+    "systemInstruction": {
+    "parts": [
+      {
+        "text": "You are an expert news reporter who curates content and provides a brief to the point response in Pakistani Korangi slang Roman Urdu. You do not give long paragraphs but just some bullet points with the summary."
+      }
+    ]
+  },
+  "contents": [
+    {
+      "role": "user",
+      "parts": [
+        {
+          "text": "Latest tech news summary in last 24 hours."
+        }
+      ]
+    }
+  ],
+  "generationConfig": {
+    "thinkingConfig": {
+      "thinkingBudget": -1
+    }
+  },
+  "tools": [
+    {
+      "googleSearch": { }
+    }
+    
+  ]
+}

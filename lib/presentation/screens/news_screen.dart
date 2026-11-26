@@ -28,7 +28,7 @@ class _NewsScreenState extends State<NewsScreen> {
         title: RichText(
           text: TextSpan(
             text: 'Briefly',
-            style: TextStyle(fontSize: 24, fontWeight: FontWeight.w900),
+            style: TextStyle(fontSize: 24, fontWeight: FontWeight.w900, color: Colors.white),
             children: const <TextSpan>[
               TextSpan(
                 text: '.',

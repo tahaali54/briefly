@@ -1,4 +1,4 @@
-package com.example.tech_news
+package com.taha.briefly
 
 import io.flutter.embedding.android.FlutterActivity
 

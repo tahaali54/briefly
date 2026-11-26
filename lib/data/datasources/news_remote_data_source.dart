@@ -1,8 +1,9 @@
 import 'package:http/http.dart' as http;
 
+import 'news_data_source.dart';
 import '../models/news_item.dart';
 
-class NewsRemoteDataSource {
+class NewsRemoteDataSource implements NewsDataSource {
   final http.Client client;
 
   NewsRemoteDataSource({http.Client? client}) : client = client ?? http.Client();
@@ -10,6 +11,7 @@ class NewsRemoteDataSource {
   static const _baseUrl =
       'https://news-curator-3494615909.us-central1.run.app/news';
 
+  @override
   Future<List<NewsItem>> fetchNews() async {
     final response = await client.get(Uri.parse(_baseUrl));
 

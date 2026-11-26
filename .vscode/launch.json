@@ -7,19 +7,28 @@
         {
             "name": "tech_news",
             "request": "launch",
-            "type": "dart"
+            "type": "dart",
+            "args": [
+                "--dart-define-from-file=.env.json"
+            ]
         },
         {
             "name": "tech_news (profile mode)",
             "request": "launch",
             "type": "dart",
-            "flutterMode": "profile"
+            "flutterMode": "profile",
+            "args": [
+                "--dart-define-from-file=.env.json"
+            ]
         },
         {
             "name": "tech_news (release mode)",
             "request": "launch",
             "type": "dart",
-            "flutterMode": "release"
+            "flutterMode": "release",
+            "args": [
+                "--dart-define-from-file=.env.json"
+            ]
         }
     ]
 }

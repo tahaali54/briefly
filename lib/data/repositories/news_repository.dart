@@ -1,8 +1,8 @@
-import '../datasources/news_remote_data_source.dart';
+import '../datasources/news_data_source.dart';
 import '../models/news_item.dart';
 
 class NewsRepository {
-  final NewsRemoteDataSource remoteDataSource;
+  final NewsDataSource remoteDataSource;
 
   NewsRepository({required this.remoteDataSource});
 
